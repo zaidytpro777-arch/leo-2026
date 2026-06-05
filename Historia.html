@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historia de los Mundiales - El Templo del Fútbol ⚽🏆</title>
+    <!-- Bootstrap 5.3.3 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <style>
+        /* Estilo Cancha / Estadio de Noche */
+        body {
+            background: radial-gradient(circle at top, #113819 0%, #081c0d 100%);
+            color: #f8f9fa;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            min-height: 100vh;
+        }
+
+        /* Navbar estilo vestidor de lujo */
+        .stadium-nav {
+            background-color: rgba(6, 23, 11, 0.9);
+            backdrop-filter: blur(8px);
+            border-bottom: 3px solid #198754;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+        }
+
+        .navbar-brand {
+            font-weight: 900;
+            letter-spacing: 1px;
+        }
+
+        /* Botones del menú */
+        .stadium-nav .btn-football {
+            color: #a3cfbb;
+            border: 2px solid #198754;
+            font-weight: bold;
+            transition: all 0.2s ease-in-out;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+
+        .stadium-nav .btn-football:hover, 
+        .stadium-nav .btn-football.active {
+            background-color: #198754 !important;
+            border-color: #38c172 !important;
+            color: #ffffff !important;
+            box-shadow: 0 0 15px rgba(25, 135, 84, 0.6);
+        }
+
+        /* Botón de hamburguesa móvil */
+        .stadium-toggler {
+            border-color: #198754 !important;
+        }
+
+        .stadium-toggler .navbar-toggler-icon {
+            filter: invert(74%) sepia(23%) text-darken;
+        }
+
+        /* Títulos */
+        .text-football-title {
+            color: #ffffff;
+            font-weight: 800;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+        }
+
+        /* Tarjetas de Hitos Históricos */
+        .history-card {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(25, 135, 84, 0.2);
+            border-radius: 16px;
+            transition: all 0.3s ease;
+        }
+
+        .history-card:hover {
+            border-color: #38c172;
+            background: rgba(255, 255, 255, 0.07);
+            box-shadow: 0 5px 15px rgba(25, 135, 84, 0.15);
+        }
+
+        /* Insignia de Año Dorada */
+        .year-badge {
+            background: linear-gradient(135deg, #ffc107 0%, #ff8f00 100%);
+            color: #000000;
+            font-weight: 800;
+            padding: 5px 14px;
+            border-radius: 6px;
+            display: inline-block;
+            box-shadow: 0 0 10px rgba(255, 193, 7, 0.3);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Barra de Navegación del Estadio -->
+    <nav class="navbar navbar-expand-lg stadium-nav sticky-top py-3">
+        <div class="container">
+            <a class="navbar-brand text-white fs-3" href="index.html">⚽ MUNDIAL 2026</a>
+            
+            <button class="navbar-toggler stadium-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#stadiumNavbar" aria-controls="stadiumNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse justify-content-end" id="stadiumNavbar">
+                <ul class="navbar-nav gap-2 mt-3 mt-lg-0">
+                    <li class="nav-item">
+                        <a href="index.html" class="btn btn-football w-100 px-3 py-2">Inicio 🏠</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Estadios.html" class="btn btn-football w-100 px-3 py-2">Estadios 🏟️</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Grupos.html" class="btn btn-football w-100 px-3 py-2">Grupos 📋</a>
+                    </li>
+                    <li class="nav-item">
+                        <!-- Botón Historia Activo en esta página -->
+                        <a href="Historia.html" class="btn btn-football active w-100 px-3 py-2">Historia 🏆</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Horarios.html" class="btn btn-football w-100 px-3 py-2">Horarios ⏰</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="MVP.html" class="btn btn-football w-100 px-3 py-2">Cracks / MVP ⭐</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Encabezado de la Página -->
+    <header class="container my-5 text-center">
+        <h1 class="display-4 text-football-title">🏆 Crónicas de la Gloria Mundial 🏆</h1>
+        <p class="lead text-white-50">Un viaje en el tiempo por los momentos legendarios que marcaron un antes y un después en el balompié.</p>
+    </header>
+
+    <!-- Contenido Histórico -->
+    <main class="container my-5" style="max-width: 900px;">
+        <div class="row g-4">
+            
+            <!-- Hito 1 -->
+            <div class="col-12">
+                <div class="history-card p-4">
+                    <div class="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center gap-3">
+                        <div>
+                            <div class="mb-2"><span class="year-badge">1930</span></div>
+                            <h2 class="h4 text-white">El Origen del Mito</h2>
+                            <p class="text-white-50 small mb-0">Uruguay organizó y se coronó en la primera edición del campeonato del mundo, derrotando a Argentina en la final de Montevideo y encendiendo la pasión global.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hito 2 -->
+            <div class="col-12">
+                <div class="history-card p-4">
+                    <div class="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center gap-3">
+                        <div>
+                            <div class="mb-2"><span class="year-badge">1970</span></div>
+                            <h2 class="h4 text-white">El Rey y el Fútbol Arte</h2>
+                            <p class="text-white-50 small mb-0">El Estadio Azteca de México vio la consagración definitiva de Pelé y una de las exhibiciones colectivas más bellas de la historia con el mítico Brasil del 70.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hito 3 -->
+            <div class="col-12">
+                <div class="history-card p-4">
+                    <div class="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center gap-3">
+                        <div>
+                            <div class="mb-2"><span class="year-badge">1986</span></div>
+                            <h2 class="h4 text-white">La Obra de un Genio</h2>
+                            <p class="text-white-50 small mb-0">Nuevamente en suelo mexicano, Diego Armando Maradona firmó la actuación individual más imponente de los mundiales con su mítica 'Mano de Dios' y el Gol del Siglo frente a Inglaterra.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hito 4 -->
+            <div class="col-12">
+                <div class="history-card p-4">
+                    <div class="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center gap-3">
+                        <div>
+                            <div class="mb-2"><span class="year-badge">2022</span></div>
+                            <h2 class="h4 text-white">La Tercera Estela</h2>
+                            <p class="text-white-50 small mb-0">Una de las finales más dramáticas de la historia contemporánea corona a Lionel Messi en Qatar, bordando la tercera estrella en el escudo argentino en un duelo épico contra Francia.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer de Vestidor -->
+    <footer class="text-center py-4 mt-5 border-top border-success border-opacity-25">
+        <p class="mb-0 text-muted small">⚽ © 2026 - Desarrollado en la Carpeta Leo2026 ⚽</p>
+    </footer>
+
+    <!-- JS de Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>

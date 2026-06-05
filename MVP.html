@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cracks y MVPs - El Templo del Fútbol ⚽⭐</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <style>
+        body {
+            background: radial-gradient(circle at top, #113819 0%, #081c0d 100%);
+            color: #f8f9fa;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            min-height: 100vh;
+        }
+
+        .stadium-nav {
+            background-color: rgba(6, 23, 11, 0.9);
+            backdrop-filter: blur(8px);
+            border-bottom: 3px solid #198754;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+        }
+
+        .navbar-brand {
+            font-weight: 900;
+            letter-spacing: 1px;
+        }
+
+        .stadium-nav .btn-football {
+            color: #a3cfbb;
+            border: 2px solid #198754;
+            font-weight: bold;
+            transition: all 0.2s ease-in-out;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+
+        .stadium-nav .btn-football:hover, 
+        .stadium-nav .btn-football.active {
+            background-color: #198754 !important;
+            border-color: #38c172 !important;
+            color: #ffffff !important;
+            box-shadow: 0 0 15px rgba(25, 135, 84, 0.6);
+        }
+
+        .stadium-toggler {
+            border-color: #198754 !important;
+        }
+
+        .stadium-toggler .navbar-toggler-icon {
+            filter: invert(74%) sepia(23%) text-darken;
+        }
+
+        .text-football-title {
+            color: #ffffff;
+            font-weight: 800;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+        }
+
+        .mvp-card {
+            background: linear-gradient(145deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.01) 100%);
+            border: 1px solid rgba(25, 135, 84, 0.3);
+            border-radius: 20px;
+            overflow: hidden;
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+        }
+
+        .mvp-card:hover {
+            transform: translateY(-5px);
+            border-color: #38c172;
+            box-shadow: 0 12px 30px rgba(25, 135, 84, 0.25);
+            background: linear-gradient(145deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.02) 100%);
+        }
+
+        .card-player-header {
+            background: rgba(25, 135, 84, 0.15);
+            border-bottom: 1px solid rgba(25, 135, 84, 0.2);
+            padding: 15px;
+        }
+
+        .progress-stat {
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            height: 8px;
+        }
+
+        .progress-stat-bar {
+            background: linear-gradient(90deg, #198754 0%, #38c172 100%);
+            border-radius: 10px;
+        }
+
+        .stat-label {
+            font-size: 0.8rem;
+            color: #a3cfbb;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg stadium-nav sticky-top py-3">
+        <div class="container">
+            <a class="navbar-brand text-white fs-3" href="index.html">⚽ MUNDIAL 2026</a>
+            
+            <button class="navbar-toggler stadium-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#stadiumNavbar" aria-controls="stadiumNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse justify-content-end" id="stadiumNavbar">
+                <ul class="navbar-nav gap-2 mt-3 mt-lg-0">
+                    <li class="nav-item">
+                        <a href="index.html" class="btn btn-football w-100 px-3 py-2">Inicio 🏠</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Estadios.html" class="btn btn-football w-100 px-3 py-2">Estadios 🏟️</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Grupos.html" class="btn btn-football w-100 px-3 py-2">Grupos 📋</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Historia.html" class="btn btn-football w-100 px-3 py-2">Historia 🏆</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Horarios.html" class="btn btn-football w-100 px-3 py-2">Horarios ⏰</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="MVP.html" class="btn btn-football active w-100 px-3 py-2">Cracks / MVP ⭐</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="container my-5 text-center">
+        <h1 class="display-4 text-football-title">⭐ Los Cracks a Seguir ⭐</h1>
+        <p class="lead text-white-50">Las superestrellas mundiales llamadas a liderar a sus naciones y pelear por el Balón de Oro del torneo.</p>
+    </header>
+
+    <main class="container my-5">
+        <div class="row row-cols-1 row-cols-md-3 g-4 justify-content-center">
+            
+            <div class="col">
+                <div class="card mvp-card h-100 text-white">
+                    <div class="card-player-header d-flex justify-content-between align-items-center">
+                        <span class="badge bg-warning text-dark fw-bold">DELANTERO</span>
+                        <h3 class="h5 mb-0 text-white fw-bold">Brasil 🇧🇷</h3>
+                    </div>
+                    <div class="card-body d-flex flex-column justify-content-between">
+                        <div>
+                            <h2 class="card-title h3 mb-1 fw-bold text-success">Vinícius Jr.</h2>
+                            <p class="card-text text-white-50 small mb-4">El desequilibrio puro, la velocidad y la magia del 'Joga Bonito'. Llega en la madurez perfecta de su carrera para devolver la copa al gigante sudamericano.</p>
+                        </div>
+                        <div class="mt-3">
+                            <div class="d-flex justify-content-between mb-1"><span class="stat-label">Velocidad</span><span class="small fw-bold">97</span></div>
+                            <div class="progress progress-stat mb-3"><div class="progress-bar progress-stat-bar" style="width: 97%"></div></div>
+                            
+                            <div class="d-flex justify-content-between mb-1"><span class="stat-label">Regate</span><span class="small fw-bold">95</span></div>
+                            <div class="progress progress-stat mb-3"><div class="progress-bar progress-stat-bar" style="width: 95%"></div></div>
+
+                            <div class="d-flex justify-content-between mb-1"><span class="stat-label">Disparo</span><span class="small fw-bold">88</span></div>
+                            <div class="progress progress-stat"><div class="progress-bar progress-stat-bar" style="width: 88%"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card mvp-card h-100 text-white">
+                    <div class="card-player-header d-flex justify-content-between align-items-center">
+                        <span class="badge bg-warning text-dark fw-bold">DELANTERO</span>
+                        <h3 class="h5 mb-0 text-white fw-bold">Francia 🇫🇷</h3>
+                    </div>
+                    <div class="card-body d-flex flex-column justify-content-between">
+                        <div>
+                            <h2 class="card-title h3 mb-1 fw-bold text-success">Kylian Mbappé</h2>
+                            <p class="card-text text-white-50 small mb-4">Potencia letal, zancada inalcanzable y un olfato goleador implacable en escenarios grandes. Busca liderar una nueva generación dorada de 'Les Bleus'.</p>
+                        </div>
+                        <div class="mt-3">
+                            <div class="d-flex justify-content-between mb-1"><span class="stat-label">Velocidad</span><span class="small fw-bold">98</span></div>
+                            <div class="progress progress-stat mb-3"><div class="progress-bar progress-stat-bar" style="width: 98%"></div></div>
+                            
+                            <div class="d-flex justify-content-between mb-1"><span class="stat-label">Regate</span><span class="small fw-bold">92</span></div>
+                            <div class="progress progress-stat mb-3"><div class="progress-bar progress-stat-bar" style="width: 92%"></div></div>
+
+                            <div class="d-flex justify-content-between mb-1"><span class="stat-label">Disparo</span><span class="small fw-bold">94</span></div>
+                            <div class="progress progress-stat"><div class="progress-bar progress-stat-bar" style="width: 94%"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card mvp-card h-100 text-white">
+                    <div class="card-player-header d-flex justify-content-between align-items-center">
+                        <span class="badge bg-success fw-bold">MEDIOCAMPISTA</span>
+                        <h3 class="h5 mb-0 text-white Look fw-bold">Inglaterra 🏴󠁧󠁢󠁥󠁮󠁧󠁿</h3>
+                    </div>
+                    <div class="card-body d-flex flex-column justify-content-between">
+                        <div>
+                            <h2 class="card-title h3 mb-1 fw-bold text-success">Jude Bellingham</h2>
+                            <p class="card-text text-white-50 small mb-4">El mediocampista total. Presencia física, elegancia técnica, liderazgo defensivo y un despliegue de área a área capaz de romper cualquier cerrojo táctico.</p>
+                        </div>
+                        <div class="mt-3">
+                            <div class="d-flex justify-content-between mb-1"><span class="stat-label">Físico</span><span class="small fw-bold">89</span></div>
+                            <div class="progress progress-stat mb-3"><div class="progress-bar progress-stat-bar" style="width: 89%"></div></div>
+                            
+                            <div class="d-flex justify-content-between mb-1"><span class="stat-label">Pase</span><span class="small fw-bold">91</span></div>
+                            <div class="progress progress-stat mb-3"><div class="progress-bar progress-stat-bar" style="width: 91%"></div></div>
+
+                            <div class="d-flex justify-content-between mb-1"><span class="stat-label">Defensa</span><span class="small fw-bold">85</span></div>
+                            <div class="progress progress-stat"><div class="progress-bar progress-stat-bar" style="width: 85%"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
